@@ -8,9 +8,9 @@
 </p>
 
 <div align="center">
-    <p>🙋‍♀️ Olá, sou a Fabyola, Desenvolvedora Full Stack formada em Análise e Desenvolvimento de Sistemas pelo IFNMG, com experiência na construção de interfaces modernas e responsivas utilizando React.js, TypeScript, HTML, CSS e JavaScript. Atuação com componentização, gerenciamento de estado, uso de props, Styled Components e Context API, além de consumo de APIs REST (fetch, axios) e integração com backend.</p>
-
-<p>Conhecimento em desenvolvimento backend com Node.js, Express e Prisma, além de experiência com bancos de dados relacionais (PostgreSQL, MySQL) e não relacional (MongoDB). Vivência com versionamento Git/GitHub, arquitetura MVC e aplicação de boas práticas de desenvolvimento.</p>
+  <p>🙋‍♀️ Olá, sou a Fabyola, desenvolvedora Full Stack formada em Análise e Desenvolvimento de Sistemas pelo IFNMG, atualmente cursando Ciência de Dados e pós-graduação em Desenvolvimento Web, além de especialização em Desenvolvimento com Inteligência Artificial.</p>
+  <p>Tenho experiência na construção de interfaces modernas e responsivas utilizando React.js, TypeScript, HTML, CSS e JavaScript, além de consumo de APIs REST (Fetch e Axios) e integração com backend. Também possuo conhecimentos em desenvolvimento backend com Node.js, Express e Prisma, bancos de dados relacionais (PostgreSQL e MySQL) e não relacionais (MongoDB). Tenho experiência com versionamento Git/GitHub, arquitetura MVC e aplicação de boas práticas de desenvolvimento.</p>
+  <p>Busco constantemente aprimorar minhas habilidades, explorando novas tecnologias e soluções que conectem desenvolvimento de software, dados e inteligência artificial.</p>
 
 </div>
 
