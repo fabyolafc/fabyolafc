@@ -87,20 +87,23 @@
 <a href="https://github.com/fabyolafc/FSW-Donalds">
 <img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=FSW-Donalds&theme=tokyonight" alt="FSW-Donalds"/>
 </a>
+<a href="https://github.com/fabyolafc/codeMater">
+<img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=codeMater&theme=tokyonight" alt="codeMater"/>
+</a>
+<a href="https://github.com/fabyolafc/blog-react">
+<img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=blog-react&theme=tokyonight" alt="rick_morty"/>
+</a>
 <a href="https://github.com/fabyolafc/StudyTrack">
 <img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=StudyTrack&theme=tokyonight" alt="StudyTrack"/>
 </a>
 <a href="https://github.com/fabyolafc/dev-tasks">
 <img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=dev-tasks&theme=tokyonight" alt="dev-tasks"/>
 </a>
-<a href="https://github.com/fabyolafc/nikel">
-<img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=nikel&theme=tokyonight" alt="nikel"/>
-</a>
-<a href="https://github.com/fabyolafc/codeMater">
-<img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=codeMater&theme=tokyonight" alt="codeMater"/>
-</a>
 <a href="https://github.com/fabyolafc/chat-docs">
 <img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=chat-docs&theme=tokyonight" alt="chat-docs"/>
+</a>
+<a href="https://github.com/fabyolafc/nikel">
+<img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=nikel&theme=tokyonight" alt="nikel"/>
 </a>
 <a href="https://github.com/fabyolafc/dev-burguer">
 <img width="282" src="https://github-readme-stats.vercel.app/api/pin/?username=fabyolafc&repo=dev-burguer&theme=tokyonight" alt="dev-burguer"/>
