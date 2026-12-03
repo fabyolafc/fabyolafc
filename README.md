@@ -4,15 +4,9 @@
   <img alt="Fabyola Campos" src="https://i.imgur.com/64Ut96K_d.png?maxwidth=520&shape=thumb&fidelity=high" height="150" style="border-radius:50%;">
 </p>
 
-<p align="center">
-  <a href="https://fabyola.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-fabyola.netlify.app-7F00FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio"></a>
-  <a href="https://fabyblog.netlify.app/"><img src="https://img.shields.io/badge/Blog-fabyblog.netlify.app-E100FF?style=for-the-badge&logo=bookstack&logoColor=white" alt="Blog"></a>
-  <a href="https://www.linkedin.com/in/fabyola-campos"><img src="https://img.shields.io/badge/LinkedIn-fabyola--campos-0F2027?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fabyolafc&color=blueviolet&style=flat-square&label=Visitas" alt="Visitas">
-  <img src="https://img.shields.io/github/followers/fabyolafc?label=Seguidores&style=flat-square&color=blueviolet" alt="Seguidores">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Desenvolvedora+Front-End+%F0%9F%92%BB;React+%E2%80%A2+TypeScript+%E2%80%A2+Next.js;Unindo+tecnologia%2C+criatividade+e+IA+%E2%9C%A8" alt="Desenvolvedora Front-End | React, TypeScript e Next.js" />
 </p>
 
 ---
@@ -30,7 +24,56 @@ Sou tecnóloga em **Análise e Desenvolvimento de Sistemas pelo IFNMG** e trabal
 
 ---
 
-## 02 — Soluções
+## 02 — Contato
+
+Vamos conversar sobre uma vaga, um projeto ou uma ideia?
+
+<p align="center">
+  <a href="mailto:fabyolacampos.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-fabyolacampos.dev@gmail.com-7F00FF?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/fabyola-campos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/fabyolacampos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
+
+---
+
+<h2 align="center">✦ Explore meus espaços na web</h2>
+
+<p align="center">
+  Projetos, experiências, aprendizados e ideias que compartilho durante minha jornada na tecnologia.
+</p>
+
+<table align="center" border="0" width="100%">
+  <tr>
+    <td align="center" width="50%" bgcolor="#171321">
+      <br/>
+      <h1>💜</h1>
+      <h2>PORTFÓLIO</h2>
+      <p>Conheça meus projetos, tecnologias e experiências em desenvolvimento.</p>
+      <br/>
+      <a href="https://fabyola.netlify.app/">
+        <img src="https://img.shields.io/badge/EXPLORAR_PORTFÓLIO-8A35C8?style=for-the-badge&logo=netlify&logoColor=white" alt="Explorar portfólio"/>
+      </a>
+      <br/><br/>
+    </td>
+    <td align="center" width="50%" bgcolor="#171321">
+      <br/>
+      <h1>✍️</h1>
+      <h2>BLOG</h2>
+      <p>Um espaço para compartilhar conhecimentos, descobertas e aprendizados.</p>
+      <br/>
+      <a href="https://fabyblog.netlify.app/">
+        <img src="https://img.shields.io/badge/ACESSAR_BLOG-A855F7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Acessar blog"/>
+      </a>
+      <br/>
+      <sub><a href="https://github.com/fabyolafc/blog-react">ver repositório ↗</a></sub>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 03 — Soluções
 
 <table>
   <tr>
@@ -139,23 +182,7 @@ Sou tecnóloga em **Análise e Desenvolvimento de Sistemas pelo IFNMG** e trabal
 
 ---
 
-## ✍️ Faby Blog
-
-<table>
-  <tr>
-    <td>
-      <b>O meu caderno de ideias, leituras e pensamentos.</b><br/>
-      Um espaço onde registro o que estou aprendendo, lendo e refletindo sobre tecnologia, desenvolvimento e carreira.
-      <br/><br/>
-      <a href="https://fabyblog.netlify.app/"><b>Ler o blog ↗</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/fabyolafc/blog-react"><b>Repositório ↗</b></a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 03 — Stack
+## 04 — Stack
 
 <table>
   <tr>
@@ -208,20 +235,10 @@ Sou tecnóloga em **Análise e Desenvolvimento de Sistemas pelo IFNMG** e trabal
 
 ---
 
-## 04 — Contato
-
-Vamos conversar sobre uma vaga, um projeto ou uma ideia?
-
-<p align="center">
-  <a href="mailto:fabyolacampos.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-fabyolacampos.dev@gmail.com-7F00FF?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://www.linkedin.com/in/fabyola-campos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://fabyola.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-8A2BE2?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio"></a>
-  <a href="https://fabyblog.netlify.app/"><img src="https://img.shields.io/badge/Blog-E100FF?style=for-the-badge&logo=bookstack&logoColor=white" alt="Blog"></a>
-  <a href="https://www.instagram.com/fabyolacampos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-</p>
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/fabyolafc/fabyolafc/output/snake.svg" alt="Snake animation" />
 </div>
+
+<p align="center">Feito com ❤️</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:7F00FF,100:E100FF&height=120&section=footer"/>
