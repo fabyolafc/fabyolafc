@@ -65,7 +65,7 @@ Vamos conversar sobre uma vaga, um projeto ou uma ideia?
         <img src="https://img.shields.io/badge/ACESSAR_BLOG-A855F7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Acessar blog"/>
       </a>
       <br/>
-      <sub><a href="https://github.com/fabyolafc/blog-react">ver repositório ↗</a></sub>
+      <sub><a href="https://github.com/fabyolafc/fabyBlog">ver repositório ↗</a></sub>
       <br/><br/>
     </td>
   </tr>
@@ -170,8 +170,7 @@ Vamos conversar sobre uma vaga, um projeto ou uma ideia?
         <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black">
       </p>
       <a href="https://dev-taskss.vercel.app/"><b>Ver projeto ↗</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/fabyolafc/dev-tasks"><b>Front-end ↗</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/fabyolafc/api-tarefas"><b>API ↗</b></a>
+      <a href="https://github.com/fabyolafc/DevTasks"><b>Repositório ↗</b></a> &nbsp;·&nbsp;
     </td>
   </tr>
 </table>
