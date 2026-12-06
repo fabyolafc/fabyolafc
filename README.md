@@ -127,7 +127,7 @@ Vamos conversar sobre uma vaga, um projeto ou uma ideia?
       <a href="https://github.com/fabyolafc/codeMater"><b>Repositório ↗</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎙️ FabyNotes</h3>
+      <h3>🎙️ MyNotes</h3>
       <sub><b>CAPTURA DE IDEIAS</b></sub>
       <p>Bloco de notas que aceita voz, com transcrição automática em português, busca em todas as notas e armazenamento no próprio navegador — sem cadastro e sem servidor.</p>
       <p>
@@ -137,7 +137,7 @@ Vamos conversar sobre uma vaga, um projeto ou uma ideia?
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
         <img src="https://img.shields.io/badge/Web_Speech_API-8A2BE2?style=flat-square">
       </p>
-      <a href="https://faby-notes.vercel.app/"><b>Ver projeto ↗</b></a> &nbsp;·&nbsp;
+      <a href="https://my-nootes.vercel.app"><b>Ver projeto ↗</b></a> &nbsp;·&nbsp;
       <a href="https://github.com/fabyolafc/nlw-expert-notes"><b>Repositório ↗</b></a>
     </td>
   </tr>
