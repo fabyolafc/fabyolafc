@@ -170,7 +170,7 @@ Vamos conversar sobre uma vaga, um projeto ou uma ideia?
         <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black">
       </p>
       <a href="https://dev-taskss.vercel.app/"><b>Ver projeto ↗</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/fabyolafc/DevTasks"><b>Repositório ↗</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/fabyolafc/DevTasks"><b>Repositório ↗</b></a>
     </td>
   </tr>
 </table>
